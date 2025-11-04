@@ -1,0 +1,11 @@
+import {BrowserRouter as Link} from 'react-router-dom'
+import React from 'react'
+
+function Home() {
+    return (
+        <div>
+        </div>
+    );
+}
+
+export default Home;
