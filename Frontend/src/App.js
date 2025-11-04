@@ -1,10 +1,10 @@
-// import {useState} from "react"
 import './App.css';
+import Main from './allComponents/MainComponent'
 
 function App() {
   return (
     <div className="App">
-      <h1>E-Dashboard</h1>
+      <Main/>
     </div>
   );
 }

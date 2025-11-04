@@ -6,15 +6,14 @@ import About from './About'
 import Home from './Home'
 import Contact from './Contact'
 
-
 function Main () {
     return (
         <React.Fragment>
-        <Header/>
-        <Home/>
-        <About/>
-        <Contact/>
-        <Footer/>
+            <Header/>
+            <Home/>
+            <About/>
+            <Contact/>
+            <Footer/>
         </React.Fragment>
     )
 }
