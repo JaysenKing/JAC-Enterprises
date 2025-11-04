@@ -1,33 +1,29 @@
-import {BrowserRouter as Router, Link, Routes, Route} from 'react-router-dom'
-import React from 'react'
-
-import About from "./About"
-import Contact from "./Contact"
-
-
-function Home() {
+function About() {
     return (
-        <Router>
-            <div>
-                <nav>
-                    <h2>About</h2>
-                        <ul>
-                            <li>
-                                <Link to="home">Home</Link>
-                            </li>
-                            <li>
-                                <Link to="contact">Contact</Link>
-                            </li>
-                        </ul>
-                </nav>
-    <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/contact" element={<Contact />} />
-    </Routes>
-        
-            </div>
-        </Router>
-
+        <div>
+            <h2>About</h2>
+            <p>This is the about page.</p>
+            <ul>Neal Billig</ul>
+                <div>   
+                    <img src="./Frontend/public/NASA.png"/>
+                </div>
+            <ul>Kayla Buckner</ul>
+                <div>   
+                    <img src="./Frontend/public/NASA.png"/>
+                </div>
+            <ul>Jaysen King</ul>
+                <div>   
+                    <img src="./Frontend/public/NASA.png"/>
+                </div>
+            <ul>Marbue Norman</ul>
+                <div>   
+                    <img src="./Frontend/public/NASA.png"/>
+                </div>
+            <ul>Danielle Siegel</ul>
+                <div>   
+                    <img src="./Frontend/public/NASA.png"/>
+                </div>
+        </div>
     );
 }
 

@@ -1,15 +1,15 @@
 import {BrowserRouter as Router, Link, Routes, Route} from 'react-router-dom'
 import './App.css';
 
-import Home from "./allComponents/Home"
 import About from "./allComponents/About"
 import Contact from "./allComponents/Contact"
 
 function App() {
   return (
-    <Router>  
-    <div>
-      <nav>
+    <div className="App">
+    <Router>
+      <div>
+      <app-header>
         <ul>
           <li>
             <Link to="/">Home</Link>
@@ -21,15 +21,18 @@ function App() {
             <Link to="contact">Contact</Link>
           </li>
         </ul>
-      </nav>
+      </app-header>
 
       <Routes>
-        <Route path="/home" element={<Home />} />
         <Route path="/about" element={<About />} />
         <Route path="/contact" element={<Contact />} />
       </Routes>
+
+    <img src="./Frontend/public/JacBkground.png" alt=""/>
+
     </div>
     </Router>
+    </div>
   );
 }
 
