@@ -1,7 +1,6 @@
 {
-<<<<<<< HEAD
-  "java.compile.nullAnalysis.mode": "automatic"
-=======
+    "cSpell.words": [
+        "Billig"
+    ],
     "java.compile.nullAnalysis.mode": "automatic"
->>>>>>> 37037863501776289baeb0cd278b67aabd671cfa
 }
