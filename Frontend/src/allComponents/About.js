@@ -1,9 +1,18 @@
+import React from 'react'
+import {Link} from 'react-router-dom'
+
+
+
 function About() {
     return (
-        <div>
-            <h2>About</h2>
-            <p>This is the about page.</p>
-        </div>
+        <React.Fragment>
+            <div>
+                <h2>About</h2>
+                <Link to='/home'/>
+                <Link to='/contact'/>
+            </div>
+        </React.Fragment>
+
     );
 }
 
