@@ -8,28 +8,31 @@ import Neal1 from "./neal1.png";
 function About() {
     return (
         <div>
+            <about-header>
             <h2>About</h2>
             <p>This is the about page.</p>
-            <ul>Neal Billig</ul>
-                <div>   
-                    <img src={Neal1} />
+            </about-header>
+                <about-body>
+                <div>Neal Billig<br></br><br></br>
+                    <img src={Neal1} alt="Neal Billig"/>
                 </div>
-            <ul>Kayla Buckner</ul>
-                <div>   
-                    <img src={Kayla1} />
+                <br></br><br></br>
+                <div>Kayla Buckner<br></br><br></br>
+                    <img src={Kayla1} alt="Kayla Buckner"/>
                 </div>
-            <ul>Jaysen King</ul>
-                <div>   
-                    <img src={Jaysen1} />
+                <br></br><br></br>
+                <div>Jaysen King<br></br><br></br>
+                    <img src={Jaysen1} alt="Jaysen King"/>
                 </div>
-            <ul>Marbue Norman</ul>
-                <div>   
-                    <img src={Marbue1} />
+                <br></br><br></br>
+                <div>Marbue Norman<br></br><br></br>
+                    <img src={Marbue1} alt="Marbue Norman"/>
                 </div>
-            <ul>Danielle Siegel</ul>
-                <div>   
-                    <img src={Danielle1} />
+                <br></br><br></br>
+                <div>Danielle Siegel<br></br><br></br>
+                <img src={Danielle1} alt="Danielle Siegel"/>
                 </div>
+                </about-body>
         </div>
     );
 }
