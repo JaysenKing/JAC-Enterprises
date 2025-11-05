@@ -9,6 +9,8 @@ public interface SpaceImageService {
 
     List<SpaceImage> getAllSpaceImages();
 
+    SpaceImage getSpaceImageById(Long id);
+
 }
 
 

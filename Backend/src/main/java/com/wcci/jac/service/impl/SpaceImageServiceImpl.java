@@ -23,4 +23,9 @@ public class SpaceImageServiceImpl implements SpaceImageService {
     public List<SpaceImage> getAllSpaceImages() {
         return spaceImageRepository.findAll();
     }
+
+    @Override
+    public SpaceImage getSpaceImageById(Long id) {
+        return spaceImageRepository.findById(id).orElseThrow(() -> new RuntimeException("SpaceImage not found with id: " + id));
+    }
 }
