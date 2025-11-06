@@ -32,8 +32,7 @@ function App() {
     </Router>
   );
 }
-
-
+export default App;
 
 // In MainComponent
 // import React from 'react'

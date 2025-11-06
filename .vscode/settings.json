@@ -1,6 +1,4 @@
 {
-    "cSpell.words": [
-        "Billig"
-    ],
-    "java.compile.nullAnalysis.mode": "automatic"
+  "cSpell.words": ["Billig", "jacsbackground"],
+  "java.compile.nullAnalysis.mode": "automatic"
 }

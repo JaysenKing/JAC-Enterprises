@@ -1,4 +1,4 @@
-import codebustersemail from "./images/codebustersemail.png"
+import CodeBustersEmail from "./images/CodeBustersEmail.png"
 
 
 function Contact() {
@@ -6,10 +6,10 @@ function Contact() {
         <div className="contact-container">
 
         <div className={"contact-body"}>
-            <h2>EMAIL US!</h2>
-            <h5>Click on your favorite person! - *hint* - NOT Neal!</h5>
+            <h2>E-MAIL US!</h2>
+            <h5>Click on the person you would like to contact!</h5>
                 <div>   
-                    <img src={codebustersemail} width={250} height={325} alt="CodeBusters"/>
+                    <img src={CodeBustersEmail} width={250} height={325} alt="CodeBusters"/>
                 </div>
                     <div>   
                     <ul className="no-bullets">
