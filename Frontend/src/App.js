@@ -33,7 +33,7 @@ function App() {
   );
 }
 
-
+export default App;
 
 // In MainComponent
 // import React from 'react'
