@@ -1,44 +1,37 @@
-import {BrowserRouter as Router, Link, Routes, Route} from 'react-router-dom'
+import React from 'react'
+import {BrowserRouter as Router, Routes, Route} from 'react-router-dom'
 import './App.css';
 
+import Header from "./allComponents/Header"
+import Footer from "./allComponents/Footer"
+import Home from "./allComponents/Home"
 import About from "./allComponents/About"
 import Contact from "./allComponents/Contact"
+// import NasaButton from ".allComponents/Buttons/NasaButton"
+
+// import Nasa from "./allComponents/nasa.png"
 
 function App() {
   return (
-    <div className="App">
-    <Router>
-      <div>
-      <app-header>
-        <ul>
-          <li>
-            <Link to="/">Home</Link>
-          </li>
-          <li>
-            <Link to="about">About</Link>
-          </li>
-          <li>
-            <Link to="contact">Contact</Link>
-          </li>
-        </ul>
-      </app-header>
+    <Router> 
+      <div className="app-container"> 
+        <Header /> 
+      <main className="main-content">
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/about" element={<About />} />
+          <Route path="/contact" element={<Contact />} />
+        </Routes>
+      </main>
+      {/* <div class="nasaButton">
+              <img src={Nasa} alt="nasaButton"></img>
+      </div>   */}
+        <Footer />
 
-      <Routes>
-        <Route path="/about" element={<About />} />
-        <Route path="/contact" element={<Contact />} />
-      </Routes>
-
-    <img src="./Frontend/public/JacBkground.png" alt=""/>
-
-    </div>
+      </div>
     </Router>
-    </div>
   );
 }
-
-export default App;
-
-
 
 
 
