@@ -1,7 +1,8 @@
 import React from 'react'
 import JacBkground from "./images/JacBkground.png"
 import Met from "./images/Met.png"
-import Nasa from "./images/NASA.png"
+// import Nasa from "./images/NASA.png"
+import NasaButton from './Buttons/NasaButton';
 
 
 function Home() {
@@ -12,8 +13,7 @@ function Home() {
             <h2>CHOOSE YOUR ADVENTURE!!</h2>
         </div>
         <div className="Button-container">
-            <a href="https://spaceplace.nasa.gov/">
-            <img className="Button-container-img" src={Nasa} alt="NasaButton"></img></a>
+            <NasaButton />
 
             <a href="https://archived.metmuseum.org/art/online-features/metkids/">
             <img className="Button-container-img" src={Met} alt="MetButton"></img></a>
