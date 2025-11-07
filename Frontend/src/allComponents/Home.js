@@ -2,7 +2,6 @@ import {useState} from "react"
 import React from 'react'
 import JacBkground from "./images/JacBkground.png"
 import Met from "./images/Met.png"
-import Nasa from "./images/NASA.png"
 import SaveButton from "./Buttons/SaveButton"
 import FavoriteButton from "./Buttons/FavoriteButton"
 import FavoritesList from "./Buttons/FavoritesList"
@@ -39,5 +38,3 @@ function Home() {
 }
 
 export default Home;
-
-// onClick="https://archived.metmuseum.org/art/online-features/metkids/"
