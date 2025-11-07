@@ -23,7 +23,7 @@ function Home() {
             <a href="https://spaceplace.nasa.gov/" target="_blank" rel="noopener noreferrer">
             <img className="Button-container-img" src={Nasa} alt="NasaButton"></img></a>
 
-            <a href="https://archived.metmuseum.org/art/online-features/metkids/">
+            <a href="https://archived.metmuseum.org/art/online-features/metkids/" target="_blank" rel="noopener noreferrer">
             <img className="Button-container-img" src={Met} alt="MetButton"></img></a>
         </div>
         <div className="favButtons">   
