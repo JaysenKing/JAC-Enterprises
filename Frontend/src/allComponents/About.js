@@ -1,7 +1,7 @@
 import daniellebiopic from "./images/daniellebiopic.jpg";
 import kaylabiopic from "./images/kaylabiopic.png";
 import jaysensbiopic from "./images/jaysensbiopic.png";
-import Marbue1 from "./images/marbue1.png";
+import Marbue1 from "./images/marbuebiopic.jpeg";
 import nealsbiopic from "./images/nealsbiopic.png";
 import CodeBustersLogo from "./images/CodeBustersLogo.png"
 
