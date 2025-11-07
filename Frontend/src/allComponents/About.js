@@ -20,7 +20,7 @@ function About() {
                     <br></br><br></br>
                 <div>Kayla Buckner<br></br><br></br>
                     <img src={kaylabiopic} width={350} height={375} alt="KaylaBuckner"/>
-                    <p>Here lies Kayla's Bio!</p>
+                    <p>Kayla is a full-stack developer in training, passionate about learning how to craft digital experiences that are both intuitive and impactful. Currently enrolled in an intensive Full-Stack Java Bootcamp, she is gaining hands-on experience with front-end and backend development. She loves solving problems, refining workflow, and building projects that merge function with creativity. Before transitioning into tech, she worked in social justice, using her degrees in communication, disaster, and trauma where she learned how deeply design and technology can influence human connection and emotional well-being. That background continues to guide how she builds — with empathy, clarity, and a strong sense of purpose, creating something where logic and art meet, and where every project helps make the digital world a little more human. When she is not coding, she recharges by drawing in charcoal, experimenting in the kitchen, and spending time with her wife. Together they share life with their two fur babies, Charlie and Luna, exploring the world, and learning new things about life along the way with the goal to feel more alive every day.</p>
                 </div>
                     <br></br><br></br>
                 <div>Jaysen King<br></br><br></br>
