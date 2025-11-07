@@ -4,13 +4,13 @@ function NasaButton({ space }) {
             headers: {
                 Accept: "application/json"
             },
-            // .then can return values
-        }).then((fullHTTPResponse) => { //fullHTTPResponse is the result of the promise of the fetch. It is an argument in an anonymous function
+
+        }).then((fullHTTPResponse) => { 
             if (!fullHTTPResponse.ok) {
                 throw new Error("Network response was not ok!");
             }
             else {
-                return fullHTTPResponse.json(); //All is good. Capture the json response we got back from the server
+                return fullHTTPResponse.json(); 
             }
         }) 
         .then((jsonFromRequest) => {
