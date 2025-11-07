@@ -10,7 +10,7 @@ import NasaButton from "./Buttons/NasaButton.js"
 
 
 function Home() {
-    const [nasaWebsite, setNasaWebsite] = useState("Initial site value");
+    const [nasaWebsite, setNasaWebsite] = useState("*Initial site value*");
     const [favorites, setFavorites] = useState([]);
 
     return (
@@ -41,4 +41,3 @@ function Home() {
 
 export default Home;
 
-// onClick="https://archived.metmuseum.org/art/online-features/metkids/"
