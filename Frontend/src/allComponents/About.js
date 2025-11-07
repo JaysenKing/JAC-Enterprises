@@ -2,9 +2,8 @@ import daniellebiopic from "./images/daniellebiopic.jpg";
 import kaylabiopic from "./images/kaylabiopic.png";
 import Jaysen1 from "./images/jaysen1.png";
 import Marbue1 from "./images/marbue1.png";
-import Neal1 from "./images/neal1.png";
+import nealsbiopic from "./images/nealsbiopic.png";
 import CodeBustersLogo from "./images/CodeBustersLogo.png"
-
 
 function About() {
     return (
@@ -15,7 +14,7 @@ function About() {
                 </div>
             <div className={"about-body"}>
                 <div>Neal Billig<br></br><br></br>
-                    <img src={Neal1} alt="Neal Billig"/>
+                    <img src={nealsbiopic} alt="Neal Billig"/>
                     <p>Here lies Neal's Bio!</p>
                 </div>
                     <br></br><br></br>
