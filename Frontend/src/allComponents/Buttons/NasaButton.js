@@ -1,5 +1,5 @@
 import React, { useState } from 'react'; 
-import nasaIcon from '../images/Nasa.png';
+import nasaIcon from '../images/NASA.png';
 
 
 function getRandomDate() {
@@ -19,6 +19,7 @@ function NasaButton() {
 
     const fetchNasa = () => {
         const randomDate = getRandomDate();
+        console.log("Button was clicked!")
         const nasaApiKey = "uav8JJhHCaKavvQjOVpCt6g0axUcLzd6BuZZcdV5"; 
         const apiUrl = `https://api.nasa.gov/planetary/apod?api_key=${nasaApiKey}&date=${randomDate}`;
 
@@ -65,20 +66,23 @@ function NasaButton() {
         })
         .catch((error) => {
             console.error("The picture didn't save in favorites " + error);
-        });    
+        });
     };
 
         return (
     <React.Fragment>
-        {}
-        <button className="Button-container-img" onClick={fetchNasa}>
-            <img src={nasaIcon} alt="NasaButton" />
+
+        <button  onClick={fetchNasa}>
+            <img 
+            src={nasaIcon} 
+            alt="NasaButton"
+            className="Button-container-img"
+            />
         </button>
 
-        {}
         {fetchedImageUrl && (
             <div className="fetched-image-container" style={{ marginTop: '20px' }}>
-                <img src={fetchedImageUrl} alt="Fetched from NASA" style={{ maxWidth: '100%' }} />
+                <img src={fetchedImageUrl} alt="Fetched from NASA" style={{ maxWidth: '80%', width:'100%', margin: '0 auto' }} />
             </div>
         )}
         </React.Fragment>
