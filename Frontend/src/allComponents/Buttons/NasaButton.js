@@ -33,7 +33,7 @@ function NasaButton() {
         throw new Error("Network response was not ok!");
         }
         else {
-             return fullHTTPResponse.json(); //All is good. Capture the json response we got back from the server
+            return fullHTTPResponse.json();
         }
     }) 
         .then((nasaData) => {
@@ -81,8 +81,12 @@ function NasaButton() {
         </button>
 
         {fetchedImageUrl && (
-            <div className="fetched-image-container" style={{ marginTop: '20px' }}>
-                <img src={fetchedImageUrl} alt="Fetched from NASA" style={{ maxWidth: '80%', width:'100%', margin: '0 auto' }} />
+            <div className="fetched-image-container">
+                <img
+                    src={fetchedImageUrl} 
+                    alt="Fetched from NASA"
+                    className="fetched-image"
+                    />
             </div>
         )}
         </React.Fragment>
