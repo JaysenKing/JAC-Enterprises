@@ -1,6 +1,6 @@
 function SaveButton({saveProp}) {
-    const saveJoke = () => {
-        fetch("http://localhost:8080/api/jokes", {
+    const saveSpaceImage = () => {
+        fetch("http://localhost:8080/api/SpaceImage", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json",
@@ -19,6 +19,6 @@ function SaveButton({saveProp}) {
         });
     };
 
-    return <button onClick={saveJoke}>Save as Favorite</button>;
+    return <button onClick={saveSpaceImage}>Save as Favorite</button>;
 }
 export default SaveButton;
