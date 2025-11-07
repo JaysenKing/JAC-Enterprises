@@ -1,5 +1,5 @@
-import Danielle1 from "./images/danielle1.png";
-import Kayla1 from "./images/kayla1.png";
+import daniellebiopic from "./images/daniellebiopic.jpg";
+import kaylabiopic from "./images/kaylabiopic.png";
 import Jaysen1 from "./images/jaysen1.png";
 import Marbue1 from "./images/marbue1.png";
 import Neal1 from "./images/neal1.png";
@@ -9,25 +9,24 @@ import CodeBustersLogo from "./images/CodeBustersLogo.png"
 function About() {
     return (
         <div className="about-container">
-
-            <div className={"about-body"}>
-                <h2>ABOUT</h2>
+            <h2>ABOUT</h2>
                 <div>   
-                    <img src={CodeBustersLogo} width={300} height={375} alt="CodeBusters"/>
+                    <img src={CodeBustersLogo} width={300} height={375} id="codeEmail" alt="CodeBusters"/>
                 </div>
+            <div className={"about-body"}>
                 <div>Neal Billig<br></br><br></br>
                     <img src={Neal1} alt="Neal Billig"/>
                     <p>Here lies Neal's Bio!</p>
                 </div>
                     <br></br><br></br>
                 <div>Kayla Buckner<br></br><br></br>
-                    <img src={Kayla1} alt="Kayla Buckner"/>
+                    <img src={kaylabiopic} width={350} height={375} alt="KaylaBuckner"/>
                     <p>Here lies Kayla's Bio!</p>
                 </div>
                     <br></br><br></br>
                 <div>Jaysen King<br></br><br></br>
                     <img src={Jaysen1} alt="Jaysen King"/>
-                    <p>Here lies Jaysen's Bio!</p>
+                    <p>Jaysen is a Creative Systems Developer with 10+ years of enterprise IT infrastructure experience and emerging full-stack expertise. He's recognized for innovative problem-solving and building scalable, user-friendly applications that bridge the gap between operations and development. He is proficient in Python, React, C++, and cloud platforms, with a growing focus on AI/ML integration. He blends artistic creativity with technical precision in all his work. When not coding, he's managing his two corgis and four cats, or exploring his love for technology, science, and high-horsepower cars. He hopes to one day restomod his 1997 Impreza coupe into a legendary 22b clone.</p>
                 </div>
                     <br></br><br></br>
                 <div>Marbue Norman<br></br><br></br>
@@ -36,8 +35,8 @@ function About() {
                 </div>
                     <br></br><br></br>
                 <div>Danielle Siegel<br></br><br></br>
-                <img src={Danielle1} alt="Danielle Siegel"/>
-                    <p>Here lies Danielle's Bio!</p>
+                <img src={daniellebiopic} alt="Danielle Siegel"/>
+                    <p>Danielle is a full-stack developer-in-training with a strong foundation in IT support, systems troubleshooting, and creative problem-solving. With a degree in Architecture and nearly a decade of experience supporting enterprise-level technology environments, she brings a unique blend of design thinking and technical expertise to every project. Currently enrolled in a full-stack software development bootcamp, Danielle is focused on building responsive, user-friendly applications and collaborating effectively in team-based environments. She approaches every challenge with better precision than an ordinary stormtrooper and the calm focus of someone attuned to the Force. When she is not coding she can be found playing with her cat Tiberius, walking her dog Falkor, or riding her e-bike with her boyfriend Tom.</p>
                 </div>
             </div>
         </div>  
