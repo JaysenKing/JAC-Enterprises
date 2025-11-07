@@ -1,5 +1,5 @@
 import React from 'react'
-import {useState} from "react"
+// import {useState} from "react"
 import {BrowserRouter as Router, Routes, Route} from 'react-router-dom'
 import './App.css';
 
@@ -8,14 +8,14 @@ import Footer from "./allComponents/Footer"
 import Home from "./allComponents/Home"
 import About from "./allComponents/About"
 import Contact from "./allComponents/Contact"
-import SaveButton from "./allComponents/Buttons/SaveButton";
-import FavoriteButton from "./allComponents/Buttons/FavoriteButton";
-import FavoritesList from "./allComponents/Buttons/FavoritesList";
-import NasaButton from "./allComponents/Buttons/NasaButton.js"
+// import SaveButton from "./allComponents/Buttons/SaveButton";
+// import FavoriteButton from "./allComponents/Buttons/FavoriteButton";
+// import FavoritesList from "./allComponents/Buttons/FavoritesList";
+// import NasaButton from "./allComponents/Buttons/NasaButton.js"
 
 function App() {
-const [nasaWebsite, setNasaWebsite] = useState("Initial site value");
-const [favorites, setFavorites] = useState([]);
+// const [nasaWebsite, setNasaWebsite] = useState("Initial site value");
+// const [favorites, setFavorites] = useState([]);
 
   return (
     <Router> 
@@ -29,11 +29,11 @@ const [favorites, setFavorites] = useState([]);
         </Routes>
       </main>
 
-      <NasaButton cupcake={setNasaWebsite}/>
+      {/* <NasaButton cupcake={setNasaWebsite}/>
         <p>{nasaWebsite}</p>
       <SaveButton saveProp={nasaWebsite} />
       <FavoriteButton favProp={setFavorites} />
-      <FavoritesList favs={favorites} />
+      <FavoritesList favs={favorites} />  */}
 
       <Footer />
       </div>
