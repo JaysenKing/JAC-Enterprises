@@ -44,7 +44,6 @@ function NasaButton() {
 
         const imageUrl = nasaData.url;
 
-            // --- 2. Instead of calling a prop, it sets its OWN state ---
             setFetchedImageUrl(imageUrl);
             
             fetch("http://localhost:8080/api/jac", { 
