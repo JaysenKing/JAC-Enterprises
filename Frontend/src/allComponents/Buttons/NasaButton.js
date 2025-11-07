@@ -21,7 +21,7 @@ function NasaButton({ space }) {
         });    
     };
 
-    return <button onClick={fetchNasa}>Get Nasa Website</button>
+    return <button onClick={fetchNasa}>Get your space picture!</button>
 }
 
 export default NasaButton;

@@ -1,6 +1,6 @@
 import daniellebiopic from "./images/daniellebiopic.jpg";
 import kaylabiopic from "./images/kaylabiopic.png";
-import Jaysen1 from "./images/jaysen1.png";
+import jaysensbiopic from "./images/jaysensbiopic.png";
 import Marbue1 from "./images/marbue1.png";
 import nealsbiopic from "./images/nealsbiopic.png";
 import CodeBustersLogo from "./images/CodeBustersLogo.png"
@@ -24,7 +24,7 @@ function About() {
                 </div>
                     <br></br><br></br>
                 <div>Jaysen King<br></br><br></br>
-                    <img src={Jaysen1} alt="Jaysen King"/>
+                    <img src={jaysensbiopic} alt="Jaysen King"/>
                     <p>Jaysen is a Creative Systems Developer with 10+ years of enterprise IT infrastructure experience and emerging full-stack expertise. He's recognized for innovative problem-solving and building scalable, user-friendly applications that bridge the gap between operations and development. He is proficient in Python, React, C++, and cloud platforms, with a growing focus on AI/ML integration. He blends artistic creativity with technical precision in all his work. When not coding, he's managing his two corgis and four cats, or exploring his love for technology, science, and high-horsepower cars. He hopes to one day restomod his 1997 Impreza coupe into a legendary 22b clone.</p>
                 </div>
                     <br></br><br></br>
