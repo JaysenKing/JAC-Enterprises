@@ -1,6 +1,5 @@
 import codebustersemail from "./images/codebustersemail.png"
 
-
 function Contact() {
     return (   
         <div className="contact-container">
@@ -14,7 +13,7 @@ function Contact() {
                     <div>   
                     <ul className="no-bullets">
                         <li>
-                        <a href="mailto:">Neal Billig</a> 
+                        <a href="mailto:billigneal@gmail.com">Neal Billig</a> 
                         </li>
                         <li>   
                         <a href="mailto:kmbuckner85@gmail.com">Kayla Buckner</a> 
@@ -23,7 +22,7 @@ function Contact() {
                         <a href="mailto:jaysen.king79@gmail.com">Jaysen King</a> 
                         </li>
                         <li>
-                        <a href="mailto:kmbuckner85@gmail.com">Marbue Norman</a> 
+                        <a href="mailto:">Marbue Norman</a> 
                         </li>
                         <li>
                         <a href="mailto:daniellesiegel78@gmail.com">Danielle Siegel</a> 

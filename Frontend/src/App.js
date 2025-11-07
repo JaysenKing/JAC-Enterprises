@@ -1,4 +1,5 @@
 import React from 'react'
+import {useState} from "react"
 import {BrowserRouter as Router, Routes, Route} from 'react-router-dom'
 import './App.css';
 
@@ -7,11 +8,15 @@ import Footer from "./allComponents/Footer"
 import Home from "./allComponents/Home"
 import About from "./allComponents/About"
 import Contact from "./allComponents/Contact"
-// import NasaButton from ".allComponents/Buttons/NasaButton"
-
-// import Nasa from "./allComponents/nasa.png"
+import SaveButton from "./allComponents/Buttons/SaveButton";
+import FavoriteButton from "./allComponents/Buttons/FavoriteButton";
+import FavoritesList from "./allComponents/Buttons/FavoritesList";
+import NasaButton from "./allComponents/Buttons/NasaButton.js"
 
 function App() {
+const [nasaWebsite, setNasaWebsite] = useState("Initial site value");
+const [favorites, setFavorites] = useState([]);
+
   return (
     <Router> 
       <div className="app-container"> 
@@ -23,11 +28,14 @@ function App() {
           <Route path="/contact" element={<Contact />} />
         </Routes>
       </main>
-      {/* <div class="nasaButton">
-              <img src={Nasa} alt="nasaButton"></img>
-      </div>   */}
-        <Footer />
 
+      <NasaButton cupcake={setNasaWebsite}/>
+        <p>{nasaWebsite}</p>
+      <SaveButton saveProp={nasaWebsite} />
+      <FavoriteButton favProp={setFavorites} />
+      <FavoritesList favs={favorites} />
+
+      <Footer />
       </div>
     </Router>
   );
@@ -65,3 +73,5 @@ export default App;
 // }
 
 // export default withRouter(Main);
+// img src={Nasa} alt="nasaButton"></img>
+//       </div>   */
