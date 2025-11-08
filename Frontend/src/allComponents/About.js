@@ -1,7 +1,7 @@
 import daniellebiopic from "./images/daniellebiopic.jpg";
 import kaylabiopic from "./images/kaylabiopic.png";
 import jaysensbiopic from "./images/jaysensbiopic.png";
-import Marbue1 from "./images/marbue1.png";
+import Marbue1 from "./images/marbuebiopic.jpeg";
 import nealsbiopic from "./images/nealsbiopic.png";
 import CodeBustersLogo from "./images/CodeBustersLogo.png"
 
@@ -15,7 +15,7 @@ function About() {
             <div className={"about-body"}>
                 <div>Neal Billig<br></br><br></br>
                     <img src={nealsbiopic} alt="Neal Billig"/>
-                    <p>Here lies Neal's Bio!</p>
+                    <p>Neal is an amateur full-stack java developer with a passion for learning about coding and all things computers. He has exceptional leadership skills, which he gained from his several years as a lead window installer. Neal also has strong attention to detail, this skill helps him with debugging and problem solving with his teammates! When he's not coding, he spends time with his wife and their 2 cats, and enjoys watching movies.</p>
                 </div>
                     <br></br><br></br>
                 <div>Kayla Buckner<br></br><br></br>

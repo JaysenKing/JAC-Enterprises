@@ -22,7 +22,7 @@ function Contact() {
                         <a href="mailto:jaysen.king79@gmail.com">Jaysen King</a> 
                         </li>
                         <li>
-                        <a href="mailto:">Marbue Norman</a> 
+                        <a href="mailto:marbuenorman01@gmail.com">Marbue Norman</a> 
                         </li>
                         <li>
                         <a href="mailto:daniellesiegel78@gmail.com">Danielle Siegel</a> 

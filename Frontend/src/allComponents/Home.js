@@ -9,7 +9,7 @@ import NasaButton from "./Buttons/NasaButton.js"
 
 
 function Home() {
-    const [nasaWebsite, setNasaWebsite] = useState("Initial site value");
+    const [nasaWebsite, setNasaWebsite] = useState("*Initial site value*");
     const [favorites, setFavorites] = useState([]);
 
     return (
@@ -21,7 +21,7 @@ function Home() {
         <div className="Button-container">
             <NasaButton />
 
-            <a href="https://archived.metmuseum.org/art/online-features/metkids/">
+            <a href="https://archived.metmuseum.org/art/online-features/metkids/" target="_blank" rel="noopener noreferrer">
             <img className="Button-container-img" src={Met} alt="MetButton"></img></a>
         </div>
         <div className="favButtons">   
