@@ -1,6 +1,4 @@
 import React, { useState } from 'react'; 
-import nasaIcon from '../images/NASA.png';
-
 
 function getRandomDate() {
     const startDate = new Date(1995, 5, 16);
@@ -11,7 +9,6 @@ function getRandomDate() {
     const randomDate = new Date(randomTimestamp);
     return randomDate.toISOString().split('T')[0];
 }
-
 
 function NasaButton() {
     
@@ -72,12 +69,7 @@ function NasaButton() {
         return (
     <React.Fragment>
 
-        <button  onClick={fetchNasa}>
-            <img 
-            src={nasaIcon} 
-            alt="NasaButton"
-            className="Button-container-img"
-            />
+        <button  onClick={fetchNasa}> Get a Space Image!
         </button>
 
         {fetchedImageUrl && (
