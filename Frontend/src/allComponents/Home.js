@@ -21,7 +21,7 @@ function Home() {
         </div>
         <div className="Button-container">
             <a href="https://spaceplace.nasa.gov/" target="_blank" rel="noopener noreferrer">
-            <img className="Button-container-img" src={Nasa} alt="NasaButton"></img></a>
+            <img className="Button-container-img" src={Nasa} alt="Nasa Click Me"></img></a>
 
             <a href="https://archived.metmuseum.org/art/online-features/metkids/" target="_blank" rel="noopener noreferrer">
             <img className="Button-container-img" src={Met} alt="MetButton"></img></a>
@@ -40,4 +40,3 @@ function Home() {
 }
 
 export default Home;
-
