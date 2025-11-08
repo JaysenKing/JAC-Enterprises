@@ -17,6 +17,14 @@ function Home() {
         <div className="Jac-container">
             <img className="jacsbackground" src={JacBkground} alt="CodeBusters"></img>
         <div class="adventureHeading">   
+            <h2>Welcome to Jac Enterprises!</h2>
+            <br></br>
+            <h4>We want you to have the time of your life, 
+            <br></br>
+            exploring this world inside of our digital space. 
+            <br></br>Come and learn about space and history and remember that 
+            <br></br>"He/she conquers who conquers him/herself!</h4>
+            <br></br>
             <h2>CHOOSE YOUR ADVENTURE!!</h2>
         </div>
         <div className="Button-container">
