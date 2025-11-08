@@ -13,19 +13,19 @@ function Contact() {
                     <div>   
                     <ul className="no-bullets">
                         <li>
-                        <a href="mailto:billigneal@gmail.com">Neal Billig</a> 
+                        <a href="mailto:billigneal@gmail.com" target="_blank" rel="noopener noreferrer">Neal Billig</a> 
                         </li>
                         <li>   
-                        <a href="mailto:kmbuckner85@gmail.com">Kayla Buckner</a> 
+                        <a href="mailto:kmbuckner85@gmail.com" target="_blank" rel="noopener noreferrer">Kayla Buckner</a> 
                         </li>
                         <li>   
-                        <a href="mailto:jaysen.king79@gmail.com">Jaysen King</a> 
+                        <a href="mailto:jaysen.king79@gmail.com" target="_blank" rel="noopener noreferrer">Jaysen King</a> 
                         </li>
                         <li>
-                        <a href="mailto:marbuenorman01@gmail.com">Marbue Norman</a> 
+                        <a href="mailto:marbuenorman01@gmail.com" target="_blank" rel="noopener noreferrer">Marbue Norman</a> 
                         </li>
                         <li>
-                        <a href="mailto:daniellesiegel78@gmail.com">Danielle Siegel</a> 
+                        <a href="mailto:daniellesiegel78@gmail.com" target="_blank" rel="noopener noreferrer">Danielle Siegel</a> 
                         </li>
                     </ul>
                     </div>

@@ -10,7 +10,7 @@ import NasaButton from "./Buttons/NasaButton.js"
 
 
 function Home() {
-    const [nasaWebsite, setNasaWebsite] = useState("*Initial site value*");
+    const [nasaWebsite, setNasaWebsite] = useState("Space: The Next Frontier... but maybe not this year.");
     const [favorites, setFavorites] = useState([]);
 
     return (
