@@ -36,9 +36,11 @@ function About() {
                     <br></br><br></br>
                 <div>Marbue Norman<br></br><br></br>
                     <img src={Marbue1} alt="Marbue Norman"/>
-                    <p>Emerging Java developer currently immersed in We Can Code IT's intensive bootcamp, rapidly acquiring skills in software development and object-oriented programming. My background in healthcare has honed my attention to detail, adaptability, and commitment to excellence - qualities I'm now applying to the tech world. At We Can Code IT, I'm building a robust foundation in Java, Spring Framework, and full-stack development. My project portfolio is expanding weekly, showcasing my growing proficiency in creating efficient, scalable applications. 
+                    <p>Emerging Java developer currently immersed in We Can Code IT's intensive bootcamp, rapidly acquiring skills in software development and object-oriented programming. My background in healthcare has honed my attention to detail, adaptability, and commitment to excellence - qualities I'm now applying to the tech world. At We Can Code IT, I'm building a robust foundation in Java, Spring Framework, and full-stack development. My project portfolio is expanding weekly, showcasing my growing proficiency in creating efficient, scalable applications. Her unique blend of healthcare experience and budding tech skills positions her to bridge the gap between these two crucial sectors. My unique blend of healthcare experience and budding tech skills positions me to bridge the gap between these two crucial sectors. Currently seeking opportunities to contribute to innovative projects and continue my growth as a Java developer.
                     <br></br><br></br>
-                    My unique blend of healthcare experience and budding tech skills positions me to bridge the gap between these two crucial sectors. Currently seeking opportunities to contribute to innovative projects and continue my growth as a Java developer.</p>
+                    When she is not Coding, she is spending time with her son and learning new recipes.
+
+                    </p>
                 </div>
                     <br></br><br></br>
                 <div>Danielle Siegel<br></br><br></br>
